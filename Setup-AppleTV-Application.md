@@ -1,1 +1,9 @@
-x
+Start with the Sample.AppleTV project over in the crex-samples repository. From here we will make a few small changes to customize it for your use.
+
+1. Make a copy of the `Sample.AppleTV` directory into your own repository.
+2. Rename the `Sample.AppleTV.csproj` file to whatever you are going to call this project (example: `Sample Church AppleTV.csproj`).
+3. Edit the file you just renamed (the `.csproj` file). Generate a new ProjectGuid value (optional but recommended), then update the RootNamespace and AssemblyName to values that make sense to your organization (example: com.samplechurch.TVApp).
+4. Edit the `AppDelegate.cs` and `Main.cs` files and change the namespace to match the RootNamespace from step 3.
+5. Edit the `Info.plist` file. Change the `CFBundleDisplayName` and `CFBundleName` values to the display name you want to appear on the Apple TV Home Screen (example: `Sample Church`). Change the `CFBundleIdentifier` value to the value that you have (or will) setup in the Apple Developer Portal for this application. Set the `CFBundleVersion` value to a value you will increment each time you submit a build to Apple (this can be a single number or a major.minor.build style number). Finally, set the `CFBundleShortVersionString` to the version number of this application as it would be recognized by Apple and the user.
+6. Edit the `Resources/config.json` file and make any changes you want, at a minimum you need to update the `ApplicationRootUrl`. You can look at the config documentation (TODO) to see what other options can be set.
+7. Finally, there are a number of JPG and PNG images in the `Assets.xcassets` folder and sub folders. Replace all of those with your own launch and app icon images.
