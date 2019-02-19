@@ -1,1 +1,4 @@
-Welcome to the crex wiki!
+Crex is a library that allows you to quickly build Apple TV, Fire TV and Roku applications that are powered by your own server using JSON API calls.
+
+Don't ask what Crex stands for. It was an acronym that no longer makes sense for what the library does, but I kept the name.
+
